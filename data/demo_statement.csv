@@ -1,0 +1,25 @@
+date,type,amount,description
+2024-01-01,credit,65000,Monthly Salary
+2024-01-03,debit,18000,House Rent
+2024-01-05,credit,12000,Freelance Project
+2024-01-07,debit,5500,Grocery Shopping
+2024-01-10,debit,2200,Electricity Bill
+2024-01-12,debit,1800,Internet Bill
+2024-01-14,credit,8000,Consulting Bonus
+2024-01-16,debit,3200,Restaurant Dining
+2024-01-18,debit,2500,Transport Fuel
+2024-01-20,debit,4000,Medical Checkup
+2024-01-22,credit,5000,Part-time Teaching
+2024-01-25,debit,1500,Phone Bill
+2024-01-27,debit,6000,University Tuition
+2024-01-28,credit,3000,Freelance Design
+2024-02-01,credit,65000,Monthly Salary
+2024-02-03,debit,18000,House Rent
+2024-02-05,debit,4800,Grocery Shopping
+2024-02-08,credit,15000,Project Payment
+2024-02-12,debit,2200,Electricity Bill
+2024-02-15,debit,8000,Hospital Bill
+2024-02-20,debit,3500,Restaurant Dining
+2024-02-22,debit,2000,Transport Fuel
+2024-02-25,debit,1500,Phone Bill
+2024-02-27,credit,4000,Bonus Payment

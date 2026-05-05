@@ -1,0 +1,46 @@
+============================================================
+  Universal Statement Analyzer
+  Version : 1.0.0
+  Report  : 2026-05-05 16:46:34
+============================================================
+
+  FINANCIAL SUMMARY
+------------------------------------------------------------
+  Currency            : BDT
+  Total Income        :      261,700.00
+  Total Expense       :            0.00
+  Balance             :      261,700.00
+  Savings Rate        :          100.0%
+  Transactions        :              24
+  Avg Transaction     :       10,904.17
+  Largest Income      : 2024-01-01            65,000.00
+
+  CREDIT ASSESSMENT
+------------------------------------------------------------
+  Score               :             650
+  Grade               :            Good
+  Risk Level          :      Low-Medium
+  Assessment          : Low risk. Eligible for most financial products.
+
+  SPENDING BY CATEGORY
+------------------------------------------------------------
+  Category         Count           Total      Average
+  --------------- ------ --------------- ------------
+  other               24      261,700.00    10,904.17
+
+  MONTHLY BREAKDOWN
+------------------------------------------------------------
+  Month              Income      Expense      Balance  Savings
+  ------------ ------------ ------------ ------------ --------
+  2026-05        261,700.00         0.00   261,700.00   100.0%
+
+  DATA QUALITY REPORT
+------------------------------------------------------------
+  Received            :         24
+  Valid               :         24
+  Invalid             :          0
+  Data Quality        :     100.0%
+
+============================================================
+  END OF REPORT — Universal Statement Analyzer
+============================================================

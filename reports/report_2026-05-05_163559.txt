@@ -1,0 +1,57 @@
+============================================================
+  Universal Statement Analyzer
+  Version : 1.0.0
+  Report  : 2026-05-05 16:35:59
+============================================================
+
+  FINANCIAL SUMMARY
+------------------------------------------------------------
+  Currency            : BDT
+  Total Income        :      177,000.00
+  Total Expense       :       84,700.00
+  Balance             :       92,300.00
+  Savings Rate        :           52.1%
+  Transactions        :              24
+  Avg Transaction     :       10,904.17
+
+  Largest Expense     : House Rent            18,000.00
+  Largest Income      : Monthly Salary        65,000.00
+
+  CREDIT ASSESSMENT
+------------------------------------------------------------
+  Score               :             610
+  Grade               :            Fair
+  Risk Level          :          Medium
+  Assessment          : Medium risk. Limited financial products available.
+
+  SPENDING BY CATEGORY
+------------------------------------------------------------
+  Category         Count           Total      Average
+  --------------- ------ --------------- ------------
+  salary               4      149,000.00    37,250.00
+  rent                 2       36,000.00    18,000.00
+  freelance            3       23,000.00     7,666.67
+  utilities            6       17,200.00     2,866.67
+  food                 4       17,000.00     4,250.00
+  education            1        6,000.00     6,000.00
+  other                1        5,000.00     5,000.00
+  transport            2        4,500.00     2,250.00
+  healthcare           1        4,000.00     4,000.00
+
+  MONTHLY BREAKDOWN
+------------------------------------------------------------
+  Month              Income      Expense      Balance  Savings
+  ------------ ------------ ------------ ------------ --------
+  2024-01         93,000.00    44,700.00    48,300.00    51.9%
+  2024-02         84,000.00    40,000.00    44,000.00    52.4%
+
+  DATA QUALITY REPORT
+------------------------------------------------------------
+  Received            :         24
+  Valid               :         24
+  Invalid             :          0
+  Data Quality        :     100.0%
+
+============================================================
+  END OF REPORT — Universal Statement Analyzer
+============================================================
